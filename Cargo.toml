@@ -1,0 +1,20 @@
+[package]
+name = "idn2caex"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.87"
+license = "MIT"
+publish = false
+
+[workspace]
+exclude = ["references"]
+
+[dependencies]
+# Fork carrying the FrameSequel receiver fix; switch back to crates.io once
+# upstream merges https://github.com/ModulaserApp/laser-dac-rs PR for it.
+laser-dac = { git = "https://github.com/FelipeRomeroArt/laser-dac-rs", branch = "fix-sequel-chunk-header", default-features = false, features = ["idn", "receiver"] }
+citp = "0.2"
+socket2 = { version = "0.5", features = ["all"] }
+rand = "0.8"
+env_logger = "0.11"
+mac_address = "1.1"

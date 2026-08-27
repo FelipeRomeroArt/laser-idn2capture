@@ -1,0 +1,10 @@
+# Build artifacts. Cargo.lock IS versioned: this is a binary crate.
+/target/
+
+# Local working material, not part of the published project.
+references/
+docs/
+.claude/
+
+# macOS
+.DS_Store
